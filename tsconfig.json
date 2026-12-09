@@ -29,5 +29,6 @@
   "include": [
     "src/**/*",
     "project-config/**/*",
+    "seeder.ts"
   ], 
 }
